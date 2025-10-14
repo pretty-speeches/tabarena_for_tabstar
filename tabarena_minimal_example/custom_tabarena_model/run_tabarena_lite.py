@@ -1,6 +1,10 @@
+from __future__ import annotations
+import sys
+sys.path.insert(0, '/Users/nathaliehauser/PycharmProjects/tabrepo')
+
 """Example code to run TabArena(-Lite) experiments with a custom model."""
 
-from __future__ import annotations
+
 
 from pathlib import Path
 
